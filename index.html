@@ -1,0 +1,2696 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>2. Sınıf BİLSEM Tablet Sınavı Hazırlık</title>
+  <style>
+    /* Tamamen Çevrimdışı & Sıfır Harici Bağımlılık CSS */
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #F1F5F9;
+      color: #0F172A;
+      line-height: 1.45;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      user-select: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      touch-action: manipulation;
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Üst Header */
+    .top-header {
+      background: #FFFFFF;
+      border-bottom: 2px solid #E2E8F0;
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #2563EB, #4F46E5);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: 900;
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+    }
+
+    .brand-title {
+      font-size: 18px;
+      font-weight: 900;
+      color: #0F172A;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      font-weight: 700;
+      color: #2563EB;
+    }
+
+    .stats-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .pill-badge {
+      padding: 6px 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pill-streak { background: #FFFBEB; border: 1.5px solid #FDE68A; color: #B45309; }
+    .pill-stars  { background: #ECFDF5; border: 1.5px solid #A7F3D0; color: #047857; }
+
+    .btn-profile {
+      background: #F1F5F9;
+      border: 1.5px solid #CBD5E1;
+      padding: 6px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 800;
+      color: #334155;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .avatar-circle {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #4F46E5;
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Ana Konteyner */
+    .container {
+      max-width: 1040px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 20px;
+      flex: 1;
+    }
+
+    /* Karşılama Banner */
+    .hero-card {
+      background: linear-gradient(135deg, #1D4ED8 0%, #4338CA 55%, #6D28D9 100%);
+      border-radius: 26px;
+      padding: 28px;
+      color: #FFFFFF;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: 0 12px 28px -6px rgba(37, 99, 235, 0.35);
+      margin-bottom: 24px;
+    }
+
+    .hero-left {
+      flex: 1 1 320px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 5px 14px;
+      border-radius: 99px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-size: 26px;
+      font-weight: 900;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .hero-title span {
+      color: #FDE047;
+    }
+
+    .hero-desc {
+      font-size: 14px;
+      color: #DBEAFE;
+      font-weight: 600;
+    }
+
+    .hero-goal-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      border-radius: 20px;
+      padding: 18px;
+      min-width: 260px;
+      flex: 0 1 300px;
+    }
+
+    .goal-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .goal-header span:last-child {
+      color: #FDE047;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: rgba(0, 0, 0, 0.28);
+      border-radius: 99px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: #FACC15;
+      border-radius: 99px;
+      transition: width 0.4s ease;
+    }
+
+    .btn-primary-cta {
+      width: 100%;
+      background: #FACC15;
+      color: #0F172A;
+      font-size: 16px;
+      font-weight: 900;
+      padding: 14px 18px;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      transition: background 0.15s;
+    }
+
+    .btn-primary-cta:hover {
+      background: #FDE047;
+    }
+
+    /* Bölüm Başlığı ve Süre Seçici */
+    .section-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 19px;
+      font-weight: 900;
+      color: #0F172A;
+    }
+
+    .timer-switch-box {
+      background: #FFFFFF;
+      border: 1.5px solid #CBD5E1;
+      padding: 8px 14px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      color: #334155;
+      cursor: pointer;
+    }
+
+    .timer-switch-box input {
+      width: 18px;
+      height: 18px;
+      accent-color: #2563EB;
+      cursor: pointer;
+    }
+
+    /* Mod Kartları Izgarası */
+    .modes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .mode-card {
+      background: #FFFFFF;
+      border: 2.5px solid #E2E8F0;
+      border-radius: 20px;
+      padding: 18px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+
+    .mode-card:hover {
+      border-color: #3B82F6;
+    }
+
+    .mode-card.featured {
+      border-color: #93C5FD;
+      background: #F8FAFF;
+    }
+
+    .mode-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .mode-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .mode-tag {
+      font-size: 11px;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    .mode-name {
+      font-size: 17px;
+      font-weight: 900;
+      color: #0F172A;
+      margin-bottom: 6px;
+    }
+
+    .mode-desc {
+      font-size: 13px;
+      color: #475569;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .mode-footer {
+      border-top: 1.5px solid #F1F5F9;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    /* Soru Havuzu & Hafıza Kartı */
+    .pool-card {
+      background: #FFFFFF;
+      border: 2px solid #E2E8F0;
+      border-radius: 22px;
+      padding: 20px;
+    }
+
+    .pool-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .pool-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .pool-badge {
+      background: #EEF2FF;
+      color: #4338CA;
+      border: 1.5px solid #C7D2FE;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .btn-reset-mem {
+      background: #F8FAFC;
+      color: #475569;
+      border: 1.5px solid #CBD5E1;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .btn-reset-mem:hover {
+      background: #FEF2F2;
+      color: #DC2626;
+      border-color: #FECACA;
+    }
+
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 10px;
+    }
+
+    .cat-pill {
+      background: #F8FAFC;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* ==================== TABLET SINAV EKRANI ==================== */
+    .quiz-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #E2E8F0;
+    }
+
+    .quiz-topbar {
+      background: #FFFFFF;
+      border-bottom: 2px solid #CBD5E1;
+      padding: 10px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .quiz-topbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .btn-exit {
+      background: #F1F5F9;
+      border: 1.5px solid #CBD5E1;
+      color: #334155;
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .q-info-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .q-num-text {
+      font-size: 17px;
+      font-weight: 900;
+      color: #0F172A;
+    }
+
+    .badge-diff {
+      font-size: 12px;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    .badge-cat {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: #F1F5F9;
+      color: #475569;
+    }
+
+    .timer-pill {
+      background: #EFF6FF;
+      border: 2px solid #BFDBFE;
+      color: #1D4ED8;
+      padding: 6px 14px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .timer-pill.danger {
+      background: #FEF2F2;
+      border-color: #FECACA;
+      color: #DC2626;
+    }
+
+    .btn-finish-top {
+      background: #059669;
+      color: #FFFFFF;
+      padding: 9px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 900;
+    }
+
+    .quiz-body {
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 16px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .question-stage {
+      background: #FFFFFF;
+      border: 2px solid #CBD5E1;
+      border-radius: 24px;
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 250px;
+    }
+
+    .question-prompt {
+      font-size: 20px;
+      font-weight: 900;
+      color: #0F172A;
+      text-align: center;
+      margin-bottom: 18px;
+      max-width: 720px;
+    }
+
+    .question-visual {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+    }
+
+    /* 4 Şık Dokunmatik Izgara */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .options-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .question-prompt {
+        font-size: 17px;
+      }
+    }
+
+    .opt-btn {
+      background: #FFFFFF;
+      border: 3px solid #CBD5E1;
+      border-radius: 20px;
+      padding: 12px;
+      min-height: 122px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      position: relative;
+      transition: all 0.15s ease;
+    }
+
+    .opt-btn:hover {
+      border-color: #60A5FA;
+    }
+
+    .opt-btn.selected {
+      border-color: #2563EB;
+      background: #EFF6FF;
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.22);
+    }
+
+    .opt-letter {
+      align-self: flex-start;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: #F1F5F9;
+      border: 1.5px solid #CBD5E1;
+      color: #334155;
+      font-size: 14px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .opt-btn.selected .opt-letter {
+      background: #2563EB;
+      border-color: #2563EB;
+      color: #FFFFFF;
+    }
+
+    .opt-content {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 900;
+      color: #0F172A;
+    }
+
+    /* Alt Navigasyon Barı */
+    .quiz-bottombar {
+      background: #FFFFFF;
+      border: 2px solid #CBD5E1;
+      border-radius: 18px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .btn-nav {
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .btn-prev {
+      background: #F1F5F9;
+      color: #334155;
+    }
+
+    .btn-prev:disabled {
+      opacity: 0.4;
+      pointer-events: none;
+    }
+
+    .btn-next {
+      background: #2563EB;
+      color: #FFFFFF;
+    }
+
+    .dots-strip {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 4px 2px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    @media (max-width: 720px) {
+      .dots-strip {
+        justify-content: flex-start;
+      }
+    }
+
+    .dot-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 900;
+      flex-shrink: 0;
+      background: #F1F5F9;
+      color: #64748B;
+      border: 1.5px solid #E2E8F0;
+    }
+
+    .dot-btn.answered {
+      background: #D1FAE5;
+      color: #065F46;
+      border-color: #6EE7B7;
+    }
+
+    .dot-btn.current {
+      background: #2563EB;
+      color: #FFFFFF;
+      border-color: #1D4ED8;
+    }
+
+    /* ==================== SONUÇ EKRANI ==================== */
+    .result-hero {
+      background: #FFFFFF;
+      border: 2px solid #E2E8F0;
+      border-radius: 26px;
+      padding: 28px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .trophy-circle {
+      width: 76px;
+      height: 76px;
+      border-radius: 22px;
+      background: #FEF3C7;
+      font-size: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .stats-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      max-width: 680px;
+      margin: 20px auto;
+    }
+
+    @media (max-width: 540px) {
+      .stats-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .stat-box {
+      border-radius: 18px;
+      padding: 14px;
+      border: 2px solid;
+    }
+
+    .stat-val {
+      font-size: 28px;
+      font-weight: 900;
+    }
+
+    .stat-lbl {
+      font-size: 12px;
+      font-weight: 900;
+      margin-top: 2px;
+    }
+
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .btn-action-sec {
+      background: #F1F5F9;
+      border: 2px solid #CBD5E1;
+      color: #1E293B;
+      padding: 13px 22px;
+      border-radius: 14px;
+      font-size: 15px;
+      font-weight: 900;
+    }
+
+    .btn-action-pri {
+      background: #2563EB;
+      color: #FFFFFF;
+      padding: 13px 22px;
+      border-radius: 14px;
+      font-size: 15px;
+      font-weight: 900;
+    }
+
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .breakdown-item {
+      background: #F8FAFC;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 14px;
+    }
+
+    .review-card {
+      border: 2px solid #E2E8F0;
+      border-radius: 18px;
+      padding: 16px;
+      margin-top: 14px;
+      background: #FFFFFF;
+    }
+
+    .review-card.is-wrong {
+      border-color: #FECACA;
+      background: #FFFBFB;
+    }
+
+    .review-card.is-correct {
+      border-color: #A7F3D0;
+      background: #F9FEFB;
+    }
+
+    .review-detail-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      background: #F8FAFC;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 12px;
+      margin-top: 10px;
+    }
+
+    .exp-box {
+      background: #EFF6FF;
+      border: 1.5px solid #BFDBFE;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 13px;
+      color: #1E3A8A;
+      margin-top: 8px;
+    }
+
+    /* Özel Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+
+    .modal-card {
+      background: #FFFFFF;
+      border-radius: 24px;
+      max-width: 420px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 2px solid #CBD5E1;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 800;
+      margin-top: 12px;
+    }
+
+    .modal-btns {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    /* SVG Yardımcı Izgaralar */
+    .mat-3x3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      background: #CBD5E1;
+      padding: 8px;
+      border-radius: 18px;
+      border: 2px solid #94A3B8;
+      width: 246px;
+      height: 246px;
+    }
+
+    .mat-cell {
+      background: #FFFFFF;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mat-qmark {
+      background: #FFFBEB;
+      border: 2.5px dashed #F43F5E;
+      color: #E11D48;
+      font-size: 32px;
+      font-weight: 900;
+    }
+
+    .analogy-2x2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      background: #1E293B;
+      padding: 10px;
+      border-radius: 18px;
+      width: 240px;
+      height: 240px;
+    }
+
+    .ana-cell {
+      background: #FFFFFF;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ÜST BAR -->
+  <header id="main-header" class="top-header">
+    <div class="header-inner">
+      <div class="brand-box" onclick="goHome()">
+        <div class="brand-icon">📱</div>
+        <div>
+          <div class="brand-title">BİLSEM Tablet Kampı</div>
+          <div class="brand-sub">2. Sınıf Tekrarsız Soru Platformu</div>
+        </div>
+      </div>
+
+      <div class="stats-bar">
+        <div class="pill-badge pill-streak">🔥 <span id="header-streak">0 Gün</span></div>
+        <div class="pill-badge pill-stars">⭐ <span id="header-total-solved">0 Soru</span></div>
+        <button type="button" class="btn-profile" onclick="openNameModal()">
+          <span class="avatar-circle" id="student-avatar">Ş</span>
+          <span id="student-name-display">Şampiyon</span>
+          <span>✏️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 1. ANA EKRAN ==================== -->
+  <main id="home-screen" class="container">
+    
+    <!-- Karşılama & Günlük Hedef -->
+    <section class="hero-card">
+      <div class="hero-left">
+        <div class="hero-tag">🎯 2. SINIF TABLET SINAVI SİMÜLASYONU</div>
+        <h1 class="hero-title">Merhaba <span id="welcome-name">Şampiyon</span>! Bugünkü 25 soruna hazır mısın?</h1>
+        <p class="hero-desc">
+          Her gün şekilleri, renkleri ve sayıları değişen 800+ soruluk akıllı havuzla ezber yapmadan gerçek sınava hazırlan.
+        </p>
+      </div>
+
+      <div class="hero-goal-box">
+        <div class="goal-header">
+          <span>BUGÜNKÜ HEDEF</span>
+          <span id="daily-progress-text">0 / 25 Soru</span>
+        </div>
+        <div class="progress-track">
+          <div id="daily-progress-bar" class="progress-fill" style="width: 0%;"></div>
+        </div>
+        <button type="button" class="btn-primary-cta" onclick="startQuiz('daily25')">
+          🚀 Günlük 25 Soruyu Başlat
+        </button>
+      </div>
+    </section>
+
+    <!-- Mod Seçimi -->
+    <div class="section-row">
+      <h2 class="section-title">Çalışma Modunu Seç</h2>
+      <label class="timer-switch-box">
+        <input type="checkbox" id="timer-toggle" checked>
+        <span>⏱️ Süre Sayacı (40 sn/soru)</span>
+      </label>
+    </div>
+
+    <div class="modes-grid">
+      <button type="button" class="mode-card featured" onclick="startQuiz('daily25')">
+        <div>
+          <div class="mode-top">
+            <div class="mode-icon" style="background:#DBEAFE;">🏆</div>
+            <span class="mode-tag" style="background:#2563EB;color:#FFF;">ÖNERİLEN</span>
+          </div>
+          <div class="mode-name">Günlük 25 Karma</div>
+          <div class="mode-desc">Kolay, Orta ve Zor seviyelerden dengeli seçilmiş 25 yepyeni soru.</div>
+        </div>
+        <div class="mode-footer" style="color:#2563EB;">
+          <span>25 Soru • Karma</span>
+          <span>Başla →</span>
+        </div>
+      </button>
+
+      <button type="button" class="mode-card" onclick="startQuiz('easy')">
+        <div>
+          <div class="mode-top">
+            <div class="mode-icon" style="background:#D1FAE5;">🌱</div>
+            <span class="mode-tag" style="background:#D1FAE5;color:#065F46;">KOLAY</span>
+          </div>
+          <div class="mode-name">Temel Kavrama</div>
+          <div class="mode-desc">Özgüven kazandıran başlangıç seviyesi şekil, sayı ve ayna soruları.</div>
+        </div>
+        <div class="mode-footer" style="color:#059669;">
+          <span>15 Soru • Kolay</span>
+          <span>Başla →</span>
+        </div>
+      </button>
+
+      <button type="button" class="mode-card" onclick="startQuiz('medium')">
+        <div>
+          <div class="mode-top">
+            <div class="mode-icon" style="background:#FEF3C7;">⚡</div>
+            <span class="mode-tag" style="background:#FEF3C7;color:#92400E;">ORTA</span>
+          </div>
+          <div class="mode-name">Sınav Standartı</div>
+          <div class="mode-desc">2. sınıf tablet sınavında en çok çıkan matris, benzeşim ve küp soruları.</div>
+        </div>
+        <div class="mode-footer" style="color:#D97706;">
+          <span>15 Soru • Orta</span>
+          <span>Başla →</span>
+        </div>
+      </button>
+
+      <button type="button" class="mode-card" onclick="startQuiz('hard')">
+        <div>
+          <div class="mode-top">
+            <div class="mode-icon" style="background:#FFE4E6;">🧠</div>
+            <span class="mode-tag" style="background:#FFE4E6;color:#9F1239;">ZOR</span>
+          </div>
+          <div class="mode-name">Şampiyonlar Ligi</div>
+          <div class="mode-desc">Eleyici dönüşümler, gölge bulma, hafıza ve tablo matrisleri.</div>
+        </div>
+        <div class="mode-footer" style="color:#E11D48;">
+          <span>15 Soru • Zor</span>
+          <span>Başla →</span>
+        </div>
+      </button>
+    </div>
+
+    <!-- 30+ Günlük Akıllı Havuz Özeti -->
+    <section class="pool-card">
+      <div class="pool-header">
+        <div>
+          <h3 class="section-title" style="font-size:17px;">30+ Günlük Tekrarsız Soru Havuzu</h3>
+          <p style="font-size:13px;color:#64748B;font-weight:600;">Çözülen sorular belleğe kaydedilir ve ertesi gün hep yeni sorular gelir.</p>
+        </div>
+        <div class="pool-actions">
+          <span id="pool-count-badge" class="pool-badge">800+ Yeni Soru Hazır</span>
+          <button type="button" class="btn-reset-mem" onclick="confirmResetMemory()">
+            🔄 Hafızayı Sıfırla (<span id="seen-count-badge">0</span>)
+          </button>
+        </div>
+      </div>
+
+      <div id="category-pills" class="cat-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 2. TABLET SINAV EKRANI ==================== -->
+  <div id="quiz-screen" class="quiz-wrapper hidden">
+    <div class="quiz-topbar">
+      <div class="quiz-topbar-inner">
+        <div class="q-info-group">
+          <button type="button" class="btn-exit" onclick="confirmExitQuiz()">✕ Çık</button>
+          <span id="q-counter" class="q-num-text">Soru 1 / 25</span>
+          <span id="q-difficulty-badge" class="badge-diff">Kolay</span>
+          <span id="q-category-badge" class="badge-cat">Matris</span>
+        </div>
+
+        <div id="timer-box" class="timer-pill">⏱️ <span id="timer-display">00:40</span></div>
+
+        <button type="button" class="btn-finish-top" onclick="openFinishModal()">Sınavı Bitir ✓</button>
+      </div>
+    </div>
+
+    <div class="quiz-body">
+      <div class="question-stage">
+        <h2 id="question-prompt" class="question-prompt">Soru yükleniyor...</h2>
+        <div id="question-visual" class="question-visual"></div>
+      </div>
+
+      <div id="options-grid" class="options-grid"></div>
+
+      <div class="quiz-bottombar">
+        <button type="button" id="prev-btn" class="btn-nav btn-prev" onclick="prevQuestion()">← Önceki</button>
+        <div id="question-dots" class="dots-strip"></div>
+        <button type="button" id="next-btn" class="btn-nav btn-next" onclick="nextQuestion()">
+          <span id="next-btn-text">Sonraki →</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 3. SONUÇ VE KARNE EKRANI ==================== -->
+  <div id="result-screen" class="container hidden">
+    <div class="result-hero">
+      <div id="result-trophy" class="trophy-circle">🏆</div>
+      <h2 id="result-title" class="section-title" style="font-size:26px;">Harika İş Çıkardın!</h2>
+      <p style="font-size:14px;color:#64748B;font-weight:700;margin-top:4px;">İşte bugünkü tablet sınavı performans karnen:</p>
+
+      <div class="stats-grid-4">
+        <div class="stat-box" style="background:#ECFDF5;border-color:#A7F3D0;color:#059669;">
+          <div id="stat-correct" class="stat-val">0</div>
+          <div class="stat-lbl">DOĞRU</div>
+        </div>
+        <div class="stat-box" style="background:#FEF2F2;border-color:#FECACA;color:#DC2626;">
+          <div id="stat-wrong" class="stat-val">0</div>
+          <div class="stat-lbl">YANLIŞ</div>
+        </div>
+        <div class="stat-box" style="background:#F8FAFC;border-color:#CBD5E1;color:#475569;">
+          <div id="stat-empty" class="stat-val">0</div>
+          <div class="stat-lbl">BOŞ</div>
+        </div>
+        <div class="stat-box" style="background:#EFF6FF;border-color:#BFDBFE;color:#2563EB;">
+          <div id="stat-score" class="stat-val">%0</div>
+          <div class="stat-lbl">BAŞARI</div>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" class="btn-action-sec" onclick="goHome()">🏠 Ana Ekrana Dön</button>
+        <button type="button" class="btn-action-pri" onclick="restartSameMode()">🔄 Yeni Sorularla Tekrar Çöz</button>
+      </div>
+    </div>
+
+    <div class="pool-card" style="margin-bottom:20px;">
+      <h3 class="section-title" style="font-size:18px;">📊 Beceri Alanı Analizi</h3>
+      <div id="category-breakdown" class="breakdown-grid"></div>
+    </div>
+
+    <div class="pool-card">
+      <div class="section-row">
+        <div>
+          <h3 class="section-title" style="font-size:18px;">🔍 Soru Çözümleri ve Mantık Açıklamaları</h3>
+          <p style="font-size:12px;color:#64748B;font-weight:700;">Yanlış ve boş soruların nasıl çözüldüğünü inceleyebilirsin.</p>
+        </div>
+        <div style="display:flex;gap:8px;">
+          <button type="button" id="rev-filter-all" onclick="filterReview('all')" style="padding:7px 14px;border-radius:10px;font-size:12px;font-weight:900;background:#2563EB;color:#FFF;">Tümü</button>
+          <button type="button" id="rev-filter-wrong" onclick="filterReview('wrong')" style="padding:7px 14px;border-radius:10px;font-size:12px;font-weight:900;background:#F1F5F9;color:#475569;">Yanlış & Boş</button>
+        </div>
+      </div>
+      <div id="review-list"></div>
+    </div>
+  </div>
+
+  <!-- ÖZEL MODAL -->
+  <div id="custom-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <h3 id="modal-title" class="section-title" style="font-size:19px;margin-bottom:8px;">Başlık</h3>
+      <p id="modal-body" style="font-size:14px;color:#475569;font-weight:600;">Açıklama</p>
+      <div id="modal-input-wrap" class="hidden">
+        <input type="text" id="modal-input" class="modal-input" maxlength="20" placeholder="Öğrencinin adı (Örn: Zeynep)">
+      </div>
+      <div class="modal-btns">
+        <button type="button" class="btn-exit" onclick="closeModal()">Vazgeç</button>
+        <button type="button" id="modal-confirm-btn" class="btn-action-pri" style="padding:9px 18px;font-size:14px;">Tamam</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ==========================================================================
+       1. RENK PALETİ VE VEKTÖREL (SVG) ÇİZİM MOTORU
+       ========================================================================== */
+    var COLORS = {
+      red: '#EF4444',
+      blue: '#3B82F6',
+      green: '#22C55E',
+      yellow: '#FACC15',
+      orange: '#F97316',
+      purple: '#9333EA',
+      pink: '#EC4899',
+      cyan: '#06B6D4',
+      brown: '#92400E',
+      dark: '#1E293B',
+      white: '#FFFFFF'
+    };
+
+    var SHAPE_NAMES_TR = {
+      circle: 'Daire',
+      square: 'Kare',
+      triangle: 'Üçgen',
+      diamond: 'Eşkenar Dörtgen',
+      star: 'Yıldız',
+      hexagon: 'Altıgen',
+      heart: 'Kalp'
+    };
+
+    var COLOR_NAMES_TR = {
+      red: 'Kırmızı',
+      blue: 'Mavi',
+      green: 'Yeşil',
+      yellow: 'Sarı',
+      orange: 'Turuncu',
+      purple: 'Mor',
+      pink: 'Pembe',
+      cyan: 'Turkuaz'
+    };
+
+    function drawShapeSVG(type, color, size, filled, extra) {
+      size = size || 44;
+      filled = (filled !== false);
+      extra = extra || '';
+      var c = COLORS[color] || color || '#3B82F6';
+      var fillAttr = filled ? c : 'none';
+      var strokeAttr = '#1E293B';
+      var sw = filled ? 2 : 3.5;
+      var half = size / 2;
+      var shapeEl = '';
+
+      if (type === 'circle') {
+        shapeEl = '<circle cx="' + half + '" cy="' + half + '" r="' + (size * 0.36) + '" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '"/>';
+      } else if (type === 'square') {
+        var s = size * 0.66;
+        var off = (size - s) / 2;
+        shapeEl = '<rect x="' + off + '" y="' + off + '" width="' + s + '" height="' + s + '" rx="4" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '"/>';
+      } else if (type === 'triangle') {
+        shapeEl = '<polygon points="' + half + ',' + (size * 0.14) + ' ' + (size * 0.86) + ',' + (size * 0.84) + ' ' + (size * 0.14) + ',' + (size * 0.84) + '" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
+      } else if (type === 'diamond') {
+        shapeEl = '<polygon points="' + half + ',' + (size * 0.1) + ' ' + (size * 0.85) + ',' + half + ' ' + half + ',' + (size * 0.9) + ' ' + (size * 0.15) + ',' + half + '" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
+      } else if (type === 'star') {
+        var pts = [];
+        for (var i = 0; i < 10; i++) {
+          var r = (i % 2 === 0) ? size * 0.42 : size * 0.18;
+          var a = (Math.PI / 5) * i - Math.PI / 2;
+          pts.push((half + r * Math.cos(a)).toFixed(1) + ',' + (half + r * Math.sin(a)).toFixed(1));
+        }
+        shapeEl = '<polygon points="' + pts.join(' ') + '" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
+      } else if (type === 'hexagon') {
+        var hpts = [];
+        for (var j = 0; j < 6; j++) {
+          var hr = size * 0.4;
+          var ha = (Math.PI / 3) * j;
+          hpts.push((half + hr * Math.cos(ha)).toFixed(1) + ',' + (half + hr * Math.sin(ha)).toFixed(1));
+        }
+        shapeEl = '<polygon points="' + hpts.join(' ') + '" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
+      } else if (type === 'heart') {
+        shapeEl = '<path d="M' + half + ' ' + (size * 0.82) + ' C' + (size * 0.15) + ' ' + (size * 0.58) + ', ' + (size * 0.1) + ' ' + (size * 0.22) + ', ' + half + ' ' + (size * 0.34) + ' C' + (size * 0.9) + ' ' + (size * 0.22) + ', ' + (size * 0.85) + ' ' + (size * 0.58) + ', ' + half + ' ' + (size * 0.82) + ' Z" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
+      } else if (type === 'arrow-up') {
+        shapeEl = '<path d="M' + half + ' ' + (size * 0.14) + ' L' + (size * 0.8) + ' ' + (size * 0.46) + ' H' + (size * 0.62) + ' V' + (size * 0.86) + ' H' + (size * 0.38) + ' V' + (size * 0.46) + ' H' + (size * 0.2) + ' Z" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
+      } else if (type === 'arrow-right') {
+        shapeEl = '<path d="M' + (size * 0.86) + ' ' + half + ' L' + (size * 0.54) + ' ' + (size * 0.2) + ' V' + (size * 0.38) + ' H' + (size * 0.14) + ' V' + (size * 0.62) + ' H' + (size * 0.54) + ' V' + (size * 0.8) + ' Z" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
+      } else if (type === 'arrow-down') {
+        shapeEl = '<path d="M' + half + ' ' + (size * 0.86) + ' L' + (size * 0.8) + ' ' + (size * 0.54) + ' H' + (size * 0.62) + ' V' + (size * 0.14) + ' H' + (size * 0.38) + ' V' + (size * 0.54) + ' H' + (size * 0.2) + ' Z" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
+      } else if (type === 'arrow-left') {
+        shapeEl = '<path d="M' + (size * 0.14) + ' ' + half + ' L' + (size * 0.46) + ' ' + (size * 0.2) + ' V' + (size * 0.38) + ' H' + (size * 0.86) + ' V' + (size * 0.62) + ' H' + (size * 0.46) + ' V' + (size * 0.8) + ' Z" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
+      } else {
+        shapeEl = '<circle cx="' + half + '" cy="' + half + '" r="' + (size * 0.35) + '" fill="' + fillAttr + '" stroke="' + strokeAttr + '" stroke-width="' + sw + '"/>';
+      }
+      return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 ' + size + ' ' + size + '" style="display:inline-block;">' + shapeEl + extra + '</svg>';
+    }
+
+    function renderMatrix3x3(cells) {
+      var html = '<div class="mat-3x3">';
+      for (var i = 0; i < cells.length; i++) {
+        var cell = cells[i];
+        if (cell === '?') {
+          html += '<div class="mat-cell mat-qmark">?</div>';
+        } else if (!cell) {
+          html += '<div class="mat-cell"></div>';
+        } else {
+          html += '<div class="mat-cell">' + drawShapeSVG(cell.t, cell.c, 52, cell.f !== false, cell.extra || '') + '</div>';
+        }
+      }
+      html += '</div>';
+      return html;
+    }
+
+    function renderCubeStack(columns) {
+      var sorted = columns.slice().sort(function(a, b) {
+        return (a.x + a.y) - (b.x + b.y);
+      });
+      var tileW = 34;
+      var tileH = 19;
+      var cubeH = 26;
+      var originX = 140;
+      var originY = 76;
+      var svgContent = '';
+
+      for (var i = 0; i < sorted.length; i++) {
+        var col = sorted[i];
+        for (var z = 0; z < col.h; z++) {
+          var cx = originX + (col.x - col.y) * tileW;
+          var cy = originY + (col.x + col.y) * tileH - z * cubeH;
+          var topPts = cx + ',' + (cy - tileH) + ' ' + (cx + tileW) + ',' + cy + ' ' + cx + ',' + (cy + tileH) + ' ' + (cx - tileW) + ',' + cy;
+          var leftPts = (cx - tileW) + ',' + cy + ' ' + cx + ',' + (cy + tileH) + ' ' + cx + ',' + (cy + tileH + cubeH) + ' ' + (cx - tileW) + ',' + (cy + cubeH);
+          var rightPts = cx + ',' + (cy + tileH) + ' ' + (cx + tileW) + ',' + cy + ' ' + (cx + tileW) + ',' + (cy + cubeH) + ' ' + cx + ',' + (cy + tileH + cubeH);
+
+          svgContent += '<polygon points="' + topPts + '" fill="#F8FAFC" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>';
+          svgContent += '<polygon points="' + leftPts + '" fill="#E2E8F0" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>';
+          svgContent += '<polygon points="' + rightPts + '" fill="#CBD5E1" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>';
+        }
+      }
+      return '<svg width="280" height="215" viewBox="0 0 280 215" style="max-width:100%;height:auto;">' + svgContent + '</svg>';
+    }
+
+    function renderColorGrid2x2(quads, size) {
+      size = size || 110;
+      var half = size / 2;
+      var coords = [
+        { x: 0, y: 0 },
+        { x: half, y: 0 },
+        { x: 0, y: half },
+        { x: half, y: half }
+      ];
+      var inner = '';
+      for (var i = 0; i < quads.length; i++) {
+        var q = quads[i];
+        var fill = COLORS[q.c] || q.c || '#FFFFFF';
+        var pos = coords[i];
+        inner += '<rect x="' + pos.x + '" y="' + pos.y + '" width="' + half + '" height="' + half + '" fill="' + fill + '" stroke="#1E293B" stroke-width="2.5"/>';
+        if (q.dot) {
+          var dotColor = COLORS[q.dot] || q.dot;
+          inner += '<circle cx="' + (pos.x + half / 2) + '" cy="' + (pos.y + half / 2) + '" r="' + (half * 0.26) + '" fill="' + dotColor + '" stroke="#1E293B" stroke-width="1.5"/>';
+        }
+        if (q.tri) {
+          var triColor = COLORS[q.tri] || q.tri;
+          inner += '<polygon points="' + (pos.x + half / 2) + ',' + (pos.y + half * 0.2) + ' ' + (pos.x + half * 0.8) + ',' + (pos.y + half * 0.8) + ' ' + (pos.x + half * 0.2) + ',' + (pos.y + half * 0.8) + '" fill="' + triColor + '" stroke="#1E293B" stroke-width="1.5"/>';
+        }
+      }
+      return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 ' + size + ' ' + size + '" style="border-radius:10px;display:inline-block;">' + inner + '</svg>';
+    }
+
+    function renderBWGrid3x3(cells, size, activeColor) {
+      size = size || 110;
+      activeColor = activeColor || '#1E293B';
+      var step = size / 3;
+      var inner = '';
+      for (var idx = 0; idx < cells.length; idx++) {
+        var val = cells[idx];
+        var r = Math.floor(idx / 3);
+        var c = idx % 3;
+        var fill = (val === 1) ? activeColor : '#FFFFFF';
+        inner += '<rect x="' + (c * step) + '" y="' + (r * step) + '" width="' + step + '" height="' + step + '" fill="' + fill + '" stroke="#334155" stroke-width="2"/>';
+      }
+      return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 ' + size + ' ' + size + '" style="border-radius:8px;display:inline-block;">' + inner + '</svg>';
+    }
+
+    function renderAnalogy2x2(topL, topR, botL) {
+      return '<div class="analogy-2x2">' +
+        '<div class="ana-cell">' + topL + '</div>' +
+        '<div class="ana-cell">' + topR + '</div>' +
+        '<div class="ana-cell">' + botL + '</div>' +
+        '<div class="ana-cell mat-qmark">?</div>' +
+      '</div>';
+    }
+
+    function renderPolyomino(blocks, isShadow, cellSize) {
+      cellSize = cellSize || 24;
+      var maxX = 0;
+      var maxY = 0;
+      for (var i = 0; i < blocks.length; i++) {
+        if (blocks[i].x > maxX) maxX = blocks[i].x;
+        if (blocks[i].y > maxY) maxY = blocks[i].y;
+      }
+      var w = (maxX + 1) * cellSize + 8;
+      var h = (maxY + 1) * cellSize + 8;
+      var inner = '';
+      for (var j = 0; j < blocks.length; j++) {
+        var b = blocks[j];
+        var fill = isShadow ? '#334155' : (COLORS[b.c] || b.c);
+        var stroke = isShadow ? '#334155' : '#1E293B';
+        var sw = isShadow ? 1 : 2;
+        inner += '<rect x="' + (4 + b.x * cellSize) + '" y="' + (4 + b.y * cellSize) + '" width="' + cellSize + '" height="' + cellSize + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + sw + '"/>';
+      }
+      return '<svg width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" style="display:inline-block;">' + inner + '</svg>';
+    }
+
+    /* ==========================================================================
+       2. SABİT ÖZEL SORULAR + 800+ DİNAMİK TEKRARSIZ SORU ÜRETİCİLERİ
+       ========================================================================== */
+    var BASE_QUESTIONS = [
+      {
+        id: 'base_m1', category: 'Matris Tamamlama', difficulty: 'hard',
+        prompt: 'Satır ve sütun kuralına göre "?" yerine hangi ok gelmelidir?',
+        visual: function() {
+          return renderMatrix3x3([
+            {t:'arrow-up',c:'purple'},   {t:'arrow-right',c:'purple'}, {t:'arrow-down',c:'purple'},
+            {t:'arrow-right',c:'green'}, {t:'arrow-down',c:'green'},   {t:'arrow-left',c:'green'},
+            {t:'arrow-down',c:'orange'}, {t:'arrow-left',c:'orange'},  '?'
+          ]);
+        },
+        options: [
+          { label: 'A', html: drawShapeSVG('arrow-up', 'orange', 50) },
+          { label: 'B', html: drawShapeSVG('arrow-right', 'orange', 50) },
+          { label: 'C', html: drawShapeSVG('arrow-down', 'orange', 50) },
+          { label: 'D', html: drawShapeSVG('arrow-up', 'green', 50) }
+        ],
+        answer: 0,
+        explanation: 'Ok her adımda saat yönünde 90° dönüyor. Alt satırda aşağı ve sola baktıktan sonra yukarı bakmalı ve turuncu renkte olmalıdır.'
+      },
+      {
+        id: 'base_g1', category: 'Gölge Bulma', difficulty: 'medium',
+        prompt: 'Yukarıda siyah gölgesi verilen blok şekli hangisidir?',
+        visual: function() {
+          return '<div style="background:#F1F5F9;padding:16px;border-radius:18px;border:2px solid #CBD5E1;">' +
+            renderPolyomino([{x:0,y:0,c:'dark'},{x:1,y:0,c:'dark'},{x:1,y:1,c:'dark'},{x:2,y:1,c:'dark'},{x:1,y:2,c:'dark'},{x:2,y:2,c:'dark'}], true, 28) +
+          '</div>';
+        },
+        options: [
+          { label: 'A', html: renderPolyomino([{x:0,y:0,c:'orange'},{x:1,y:0,c:'orange'},{x:1,y:1,c:'green'},{x:2,y:1,c:'blue'},{x:1,y:2,c:'orange'},{x:2,y:2,c:'orange'}], false, 20) },
+          { label: 'B', html: renderPolyomino([{x:1,y:0,c:'orange'},{x:0,y:1,c:'blue'},{x:1,y:1,c:'blue'},{x:2,y:1,c:'orange'},{x:0,y:2,c:'orange'},{x:1,y:2,c:'green'}], false, 20) },
+          { label: 'C', html: renderPolyomino([{x:0,y:0,c:'blue'},{x:1,y:0,c:'blue'},{x:2,y:0,c:'blue'},{x:0,y:1,c:'blue'},{x:1,y:1,c:'blue'},{x:0,y:2,c:'orange'}], false, 20) },
+          { label: 'D', html: renderPolyomino([{x:1,y:0,c:'green'},{x:0,y:1,c:'orange'},{x:1,y:1,c:'green'},{x:0,y:2,c:'orange'},{x:1,y:2,c:'green'}], false, 20) }
+        ],
+        answer: 0,
+        explanation: 'Gölgenin üst sırasında solda 2 kare çıkıntı, orta ve alt sırasında sağa yaslı 2x2 blok var. Buna uyan tek şekil A seçeneğidir.'
+      },
+      {
+        id: 'base_g2', category: 'Gölge Bulma', difficulty: 'hard',
+        prompt: 'Verilen siyah gölge hangi renkli şekle aittir?',
+        visual: function() {
+          return '<div style="background:#F1F5F9;padding:16px;border-radius:18px;border:2px solid #CBD5E1;">' +
+            renderPolyomino([{x:0,y:0,c:'dark'},{x:1,y:0,c:'dark'},{x:2,y:0,c:'dark'},{x:1,y:1,c:'dark'},{x:2,y:1,c:'dark'}], true, 30) +
+          '</div>';
+        },
+        options: [
+          { label: 'A', html: renderPolyomino([{x:0,y:0,c:'orange'},{x:1,y:0,c:'orange'},{x:2,y:0,c:'orange'},{x:0,y:1,c:'purple'},{x:1,y:1,c:'orange'}], false, 21) },
+          { label: 'B', html: renderPolyomino([{x:0,y:0,c:'purple'},{x:1,y:0,c:'red'},{x:2,y:0,c:'red'},{x:1,y:1,c:'red'},{x:2,y:1,c:'red'}], false, 21) },
+          { label: 'C', html: renderPolyomino([{x:1,y:0,c:'red'},{x:1,y:1,c:'orange'},{x:0,y:2,c:'orange'},{x:1,y:2,c:'red'}], false, 21) },
+          { label: 'D', html: renderPolyomino([{x:1,y:0,c:'purple'},{x:2,y:0,c:'purple'},{x:0,y:1,c:'red'},{x:1,y:1,c:'red'},{x:2,y:1,c:'orange'}], false, 21) }
+        ],
+        answer: 1,
+        explanation: 'Üstte 3 kare, altta sağ tarafa yaslı 2 kare bulunuyor. Bu dış sınıra B seçeneği birebir oturur.'
+      },
+      {
+        id: 'base_g3', category: 'Gölge Bulma', difficulty: 'hard',
+        prompt: 'Aşağıdaki şekillerden hangisinin gölgesi yukarıdaki ile aynıdır?',
+        visual: function() {
+          return '<div style="background:#F1F5F9;padding:16px;border-radius:18px;border:2px solid #CBD5E1;">' +
+            renderPolyomino([{x:1,y:0,c:'dark'},{x:0,y:1,c:'dark'},{x:1,y:1,c:'dark'},{x:2,y:1,c:'dark'},{x:1,y:2,c:'dark'}], true, 28) +
+          '</div>';
+        },
+        options: [
+          { label: 'A', html: renderPolyomino([{x:1,y:0,c:'blue'},{x:0,y:1,c:'purple'},{x:1,y:1,c:'blue'},{x:2,y:1,c:'orange'},{x:1,y:2,c:'blue'}], false, 20) },
+          { label: 'B', html: renderPolyomino([{x:1,y:0,c:'blue'},{x:0,y:1,c:'orange'},{x:1,y:1,c:'blue'},{x:2,y:1,c:'orange'},{x:1,y:2,c:'blue'},{x:1,y:3,c:'purple'}], false, 18) },
+          { label: 'C', html: renderPolyomino([{x:1,y:0,c:'purple'},{x:0,y:1,c:'blue'},{x:1,y:1,c:'blue'},{x:2,y:1,c:'purple'},{x:2,y:2,c:'orange'}], false, 20) },
+          { label: 'D', html: renderPolyomino([{x:0,y:0,c:'orange'},{x:1,y:0,c:'blue'},{x:2,y:0,c:'orange'},{x:1,y:1,c:'blue'},{x:1,y:2,c:'purple'}], false, 20) }
+        ],
+        answer: 0,
+        explanation: 'Gölge simetrik bir artı (+) işaretidir. B şıkkının alt kolu 2 kare olduğu için elenir; doğru cevap A seçeneğidir.'
+      },
+      {
+        id: 'base_tri1', category: 'Örüntü & Dikkat', difficulty: 'medium',
+        prompt: 'Şekilde toplam kaç tane üçgen vardır?',
+        visual: function() {
+          return '<svg width="190" height="150" viewBox="0 0 200 160">' +
+            '<polygon points="100,15 20,145 180,145" fill="#FEF3C7" stroke="#1E293B" stroke-width="3.5" stroke-linejoin="round"/>' +
+            '<line x1="100" y1="15" x2="73" y2="145" stroke="#1E293B" stroke-width="3"/>' +
+            '<line x1="100" y1="15" x2="127" y2="145" stroke="#1E293B" stroke-width="3"/>' +
+          '</svg>';
+        },
+        options: [
+          { label: 'A', text: '3 Üçgen' },
+          { label: 'B', text: '5 Üçgen' },
+          { label: 'C', text: '6 Üçgen' },
+          { label: 'D', text: '4 Üçgen' }
+        ],
+        answer: 2,
+        explanation: 'Tekli 3 küçük üçgen + ikili birleşimlerden 2 üçgen + en dıştaki 1 büyük üçgen = Toplam 6 üçgen vardır.'
+      }
+    ];
+
+    // Dinamik Üretici 1: 3x3 Matris Tamamlama (150 Soru)
+    function generateDynamicMatrices(count) {
+      var shapes = ['circle', 'square', 'triangle', 'diamond', 'star', 'hexagon', 'heart'];
+      var colors = ['red', 'blue', 'green', 'yellow', 'orange', 'purple', 'pink', 'cyan'];
+      var list = [];
+
+      for (var i = 0; i < count; i++) {
+        (function(idx) {
+          var s1 = shapes[idx % shapes.length];
+          var s2 = shapes[(idx + 2) % shapes.length];
+          var s3 = shapes[(idx + 4) % shapes.length];
+          var c1 = colors[(idx * 3) % colors.length];
+          var c2 = colors[(idx * 3 + 1) % colors.length];
+          var c3 = colors[(idx * 3 + 2) % colors.length];
+          var isSudoku = (idx % 3 === 1);
+          var diff = isSudoku ? 'medium' : 'easy';
+
+          var cells, ansShape, ansColor, expText;
+          if (!isSudoku) {
+            cells = [
+              {t:s1,c:c1}, {t:s1,c:c2}, {t:s1,c:c3},
+              {t:s2,c:c1}, {t:s2,c:c2}, {t:s2,c:c3},
+              {t:s3,c:c1}, {t:s3,c:c2}, '?'
+            ];
+            ansShape = s3;
+            ansColor = c3;
+            expText = '3. satırda şekil ' + SHAPE_NAMES_TR[s3] + ', 3. sütunda renk ' + COLOR_NAMES_TR[c3] + ' olmalıdır.';
+          } else {
+            cells = [
+              {t:s1,c:c1}, {t:s2,c:c2}, {t:s3,c:c3},
+              {t:s2,c:c2}, {t:s3,c:c3}, {t:s1,c:c1},
+              {t:s3,c:c3}, {t:s1,c:c1}, '?'
+            ];
+            ansShape = s2;
+            ansColor = c2;
+            expText = 'Her satır ve sütunda 3 farklı şekil birer kez yer alıyor. Eksik olan ' + COLOR_NAMES_TR[c2] + ' ' + SHAPE_NAMES_TR[s2] + ' şeklidir.';
+          }
+
+          var correctIdx = idx % 4;
+          var distractors = [
+            { t: ansShape, c: c1 },
+            { t: s1, c: ansColor },
+            { t: (s2 === ansShape ? s3 : s2), c: (c2 === ansColor ? c1 : c2) }
+          ];
+
+          var opts = [];
+          var dPtr = 0;
+          for (var k = 0; k < 4; k++) {
+            var item = (k === correctIdx) ? { t: ansShape, c: ansColor } : distractors[dPtr++];
+            opts.push({
+              label: ['A', 'B', 'C', 'D'][k],
+              html: drawShapeSVG(item.t, item.c, 50)
+            });
+          }
+
+          list.push({
+            id: 'dyn_mat_' + idx,
+            category: 'Matris Tamamlama',
+            difficulty: diff,
+            prompt: isSudoku
+              ? 'Her satır ve sütunda her şekilden birer tane olmalıdır. "?" yerine hangisi gelir?'
+              : 'Tablodaki satır ve sütun kuralına göre "?" yerine hangi şekil gelmelidir?',
+            visual: function() { return renderMatrix3x3(cells); },
+            options: opts,
+            answer: correctIdx,
+            explanation: expText
+          });
+        })(i);
+      }
+      return list;
+    }
+
+    // Dinamik Üretici 2: Ayna Simetrisi (110 Soru)
+    function generateDynamicMirrors(count) {
+      var palette = ['red', 'blue', 'green', 'yellow', 'orange', 'purple', 'pink', 'cyan'];
+      var list = [];
+
+      for (var i = 0; i < count; i++) {
+        (function(idx) {
+          var cA = palette[idx % palette.length];
+          var cB = palette[(idx + 2) % palette.length];
+          var cC = palette[(idx + 4) % palette.length];
+          var cD = palette[(idx + 6) % palette.length];
+          var dotC = palette[(idx + 1) % palette.length];
+
+          var isHorizontal = (idx % 3 === 2);
+          var diff = isHorizontal ? 'medium' : 'easy';
+
+          var orig = [{c:cA}, {c:cB, dot:dotC}, {c:cC}, {c:cD}];
+          var mirrored = isHorizontal
+            ? [{c:cC}, {c:cD}, {c:cA}, {c:cB, dot:dotC}]
+            : [{c:cB, dot:dotC}, {c:cA}, {c:cD}, {c:cC}];
+
+          var wrongs = [
+            orig,
+            [{c:cD}, {c:cC}, {c:cB, dot:dotC}, {c:cA}],
+            [{c:cB, dot:dotC}, {c:cD}, {c:cA}, {c:cC}]
+          ];
+
+          var correctIdx = (idx * 3) % 4;
+          var wPtr = 0;
+          var opts = [];
+          for (var k = 0; k < 4; k++) {
+            var g = (k === correctIdx) ? mirrored : wrongs[wPtr++];
+            opts.push({ label: ['A', 'B', 'C', 'D'][k], html: renderColorGrid2x2(g, 80) });
+          }
+
+          list.push({
+            id: 'dyn_mir_' + idx,
+            category: 'Ayna Simetrisi',
+            difficulty: diff,
+            prompt: isHorizontal
+              ? 'Alt taraftaki yatay aynaya göre şeklin yansıması hangisidir?'
+              : 'Sağ taraftaki dikey aynaya göre şeklin görüntüsü hangisidir?',
+            visual: function() {
+              if (isHorizontal) {
+                return '<div style="display:flex;flex-direction:column;align-items:center;gap:8px;">' +
+                  renderColorGrid2x2(orig, 98) +
+                  '<div style="width:130px;border-top:4px dashed #06B6D4;text-align:center;font-size:11px;font-weight:900;color:#0891B2;">YATAY AYNA</div>' +
+                  '<div style="width:98px;height:98px;border-radius:12px;border:2.5px dashed #F43F5E;background:#FFF1F2;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900;color:#E11D48;">?</div>' +
+                '</div>';
+              }
+              return '<div style="display:flex;align-items:center;gap:14px;">' +
+                renderColorGrid2x2(orig, 110) +
+                '<div style="display:flex;flex-direction:column;align-items:center;"><span style="font-size:11px;font-weight:900;color:#0891B2;margin-bottom:4px;">AYNA</span><div style="width:2px;height:116px;border-left:4px dashed #06B6D4;"></div></div>' +
+                '<div style="width:110px;height:110px;border-radius:12px;border:2.5px dashed #F43F5E;background:#FFF1F2;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900;color:#E11D48;">?</div>' +
+              '</div>';
+            },
+            options: opts,
+            answer: correctIdx,
+            explanation: isHorizontal
+              ? 'Yatay aynada üst ve alt sıra yer değiştirir. Alt sıradaki kareler üst sıraya çıkar.'
+              : 'Dikey aynada sağ ve sol taraf yer değiştirir. Aynaya yakın olan noktalı kare sol tarafa geçer.'
+          });
+        })(i);
+      }
+      return list;
+    }
+
+    // Dinamik Üretici 3: Şekil Döndürme (100 Soru)
+    function generateDynamicRotations(count) {
+      var palette = ['orange', 'blue', 'green', 'purple', 'red', 'yellow', 'pink', 'cyan'];
+      var list = [];
+
+      for (var i = 0; i < count; i++) {
+        (function(idx) {
+          var c0 = palette[idx % palette.length];
+          var c1 = palette[(idx + 2) % palette.length];
+          var c2 = palette[(idx + 4) % palette.length];
+          var c3 = palette[(idx + 6) % palette.length];
+
+          var mode = idx % 3;
+          var orig = [{c:c0, dot:'dark'}, {c:c1}, {c:c2}, {c:c3}];
+          var rotated, angleLabel, diff, expText;
+
+          if (mode === 0) {
+            rotated = [{c:c2}, {c:c0, dot:'dark'}, {c:c3}, {c:c1}];
+            angleLabel = '90° Sağa';
+            diff = 'easy';
+            expText = 'Saat yönünde 90° döndürmede sol üstteki noktalı kare sağ üst köşeye geçer.';
+          } else if (mode === 1) {
+            rotated = [{c:c3}, {c:c2}, {c:c1}, {c:c0, dot:'dark'}];
+            angleLabel = '180° Yarım Tur';
+            diff = 'medium';
+            expText = '180° döndürmede köşeler çapraz yer değiştirir; sol üstteki noktalı kare sağ alt köşeye gelir.';
+          } else {
+            rotated = [{c:c1}, {c:c3}, {c:c0, dot:'dark'}, {c:c2}];
+            angleLabel = '90° Sola (↺)';
+            diff = 'hard';
+            expText = 'Saat yönünün tersine (sola) 90° döndürmede sol üstteki noktalı kare sol alt köşeye iner.';
+          }
+
+          var wrongs = [
+            orig,
+            [{c:c1}, {c:c0, dot:'dark'}, {c:c3}, {c:c2}],
+            [{c:c2}, {c:c3}, {c:c0, dot:'dark'}, {c:c1}]
+          ];
+          var correctIdx = (idx + 1) % 4;
+          var wPtr = 0;
+          var opts = [];
+          for (var k = 0; k < 4; k++) {
+            var g = (k === correctIdx) ? rotated : wrongs[wPtr++];
+            opts.push({ label: ['A', 'B', 'C', 'D'][k], html: renderColorGrid2x2(g, 80) });
+          }
+
+          list.push({
+            id: 'dyn_rot_' + idx,
+            category: 'Şekil Döndürme',
+            difficulty: diff,
+            prompt: 'Şekil ' + angleLabel + ' döndürülürse hangi görüntü oluşur?',
+            visual: function() {
+              return '<div style="display:flex;align-items:center;gap:16px;">' +
+                renderColorGrid2x2(orig, 110) +
+                '<div style="display:flex;flex-direction:column;align-items:center;color:#EA580C;font-weight:900;">' +
+                  '<span style="font-size:24px;">' + (mode === 2 ? '↺' : '↻') + '</span>' +
+                  '<span style="font-size:13px;">' + angleLabel + '</span>' +
+                '</div>' +
+                '<div style="width:110px;height:110px;border-radius:12px;border:2.5px dashed #F43F5E;background:#FFF1F2;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900;color:#E11D48;">?</div>' +
+              '</div>';
+            },
+            options: opts,
+            answer: correctIdx,
+            explanation: expText
+          });
+        })(i);
+      }
+      return list;
+    }
+
+    // Dinamik Üretici 4: Birim Küp Sayma (100 Soru)
+    function generateDynamicCubes(count) {
+      var list = [];
+      for (var i = 0; i < count; i++) {
+        (function(idx) {
+          var diff = (idx % 3 === 0) ? 'easy' : ((idx % 3 === 1) ? 'medium' : 'hard');
+          var cols = [];
+          var totalCubes = 0;
+
+          for (var x = 0; x < 3; x++) {
+            for (var y = 0; y < 2; y++) {
+              var h = 0;
+              if (diff === 'easy') {
+                h = ((x + y + idx) % 2 === 0) ? 1 : (y === 0 ? 1 : 0);
+              } else if (diff === 'medium') {
+                h = (y === 0) ? ((x + idx) % 2 + 1) : ((x + idx) % 2);
+              } else {
+                h = (y === 0) ? ((x + idx) % 3 + 1) : ((x + idx) % 2 + 1);
+              }
+              if (h > 0) {
+                cols.push({ x: x, y: y, h: h });
+                totalCubes += h;
+              }
+            }
+          }
+          if (totalCubes < 3) {
+            cols.push({ x: 0, y: 0, h: 2 });
+            totalCubes += 2;
+          }
+
+          var correctIdx = idx % 4;
+          var wrongVals = [totalCubes - 1, totalCubes + 1, totalCubes + 2];
+          if (totalCubes <= 3) wrongVals[0] = totalCubes + 3;
+
+          var wPtr = 0;
+          var opts = [];
+          for (var k = 0; k < 4; k++) {
+            var val = (k === correctIdx) ? totalCubes : wrongVals[wPtr++];
+            opts.push({ label: ['A', 'B', 'C', 'D'][k], text: val + ' Küp' });
+          }
+
+          list.push({
+            id: 'dyn_cube_' + idx,
+            category: 'Birim Küp Sayma',
+            difficulty: diff,
+            prompt: 'Verilen 3 boyutlu yapıda toplam kaç tane birim küp vardır?',
+            visual: function() { return renderCubeStack(cols); },
+            options: opts,
+            answer: correctIdx,
+            explanation: 'Her sütundaki kat yüksekliklerini (alttaki gizli destek küpleri dahil) topladığımızda toplam ' + totalCubes + ' birim küp vardır.'
+          });
+        })(i);
+      }
+      return list;
+    }
+
+    // Dinamik Üretici 5: Sayı Örüntüleri (110 Soru)
+    function generateDynamicNumbers(count) {
+      var list = [];
+      for (var i = 0; i < count; i++) {
+        (function(idx) {
+          var diff = (idx % 3 === 0) ? 'easy' : ((idx % 3 === 1) ? 'medium' : 'hard');
+          var step = (diff === 'easy') ? ((idx % 2 === 0) ? 2 : 5) : ((diff === 'medium') ? ((idx % 2 === 0) ? 3 : 4) : ((idx % 2 === 0) ? 6 : 7));
+          var start = 4 + (idx % 25);
+          var seq = [];
+          for (var s = 0; s < 6; s++) {
+            seq.push(start + s * step);
+          }
+          var ans = start + 6 * step;
+
+          var correctIdx = (idx * 2 + 1) % 4;
+          var wrongs = [ans - 1, ans + step, ans + 2];
+          var wPtr = 0;
+          var opts = [];
+          for (var k = 0; k < 4; k++) {
+            var val = (k === correctIdx) ? ans : wrongs[wPtr++];
+            opts.push({ label: ['A', 'B', 'C', 'D'][k], text: String(val) });
+          }
+
+          list.push({
+            id: 'dyn_num_' + idx,
+            category: 'Örüntü & Dikkat',
+            difficulty: diff,
+            prompt: 'Sayıların artış kuralına göre soru işareti (?) yerine hangi sayı gelmelidir?',
+            visual: function() {
+              var boxes = '';
+              for (var n = 0; n < seq.length; n++) {
+                boxes += '<div style="width:48px;height:48px;border-radius:14px;background:#DBEAFE;border:2px solid #93C5FD;color:#1E3A8A;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;">' + seq[n] + '</div>';
+              }
+              boxes += '<div style="width:48px;height:48px;border-radius:14px;background:#FFF1F2;border:2.5px dashed #F43F5E;color:#E11D48;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;">?</div>';
+              return '<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;">' + boxes + '</div>';
+            },
+            options: opts,
+            answer: correctIdx,
+            explanation: 'Sayılar her adımda +' + step + ' artıyor. Son sayı ' + seq[5] + ' + ' + step + ' = ' + ans + ' olmalıdır.'
+          });
+        })(i);
+      }
+      return list;
+    }
+
+    // Dinamik Üretici 6: Parça-Bütün & Negatif (100 Soru)
+    function generateDynamicPartWhole(count) {
+      var colors = ['#3B82F6', '#22C55E', '#9333EA', '#F97316', '#EC4899'];
+      var list = [];
+
+      for (var i = 0; i < count; i++) {
+        (function(idx) {
+          var isNegative = (idx % 2 === 1);
+          var col = colors[idx % colors.length];
+          var diff = (idx % 3 === 0) ? 'easy' : ((idx % 3 === 1) ? 'medium' : 'hard');
+
+          if (!isNegative) {
+            var g1 = [];
+            var g2 = [];
+            var union = [];
+            for (var c = 0; c < 9; c++) {
+              var v1 = ((c + idx) % 3 === 0) ? 1 : 0;
+              var v2 = ((c * 2 + idx) % 4 === 1) ? 1 : 0;
+              g1.push(v1);
+              g2.push(v2);
+              union.push((v1 || v2) ? 1 : 0);
+            }
+            var w3 = union.slice();
+            var flipIdx = idx % 9;
+            w3[flipIdx] = w3[flipIdx] ? 0 : 1;
+
+            var wrongs = [g1, g2, w3];
+            var correctIdx = idx % 4;
+            var wPtr = 0;
+            var opts = [];
+            for (var k = 0; k < 4; k++) {
+              var arr = (k === correctIdx) ? union : wrongs[wPtr++];
+              opts.push({ label: ['A', 'B', 'C', 'D'][k], html: renderBWGrid3x3(arr, 78, col) });
+            }
+
+            list.push({
+              id: 'dyn_pw_' + idx,
+              category: 'Parça-Bütün',
+              difficulty: diff,
+              prompt: '1. şekil ile 2. şekil üst üste konulursa hangi görüntü oluşur? (Beyazlar boştur.)',
+              visual: function() {
+                return '<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;">' +
+                  '<div style="text-align:center;"><div style="font-size:11px;font-weight:800;color:#64748B;margin-bottom:4px;">1. Şekil</div>' + renderBWGrid3x3(g1, 86, col) + '</div>' +
+                  '<span style="font-size:22px;font-weight:900;">+</span>' +
+                  '<div style="text-align:center;"><div style="font-size:11px;font-weight:800;color:#64748B;margin-bottom:4px;">2. Şekil</div>' + renderBWGrid3x3(g2, 86, col) + '</div>' +
+                  '<span style="font-size:22px;font-weight:900;">=</span>' +
+                  '<div style="width:86px;height:86px;border-radius:10px;border:2.5px dashed #F43F5E;background:#FFF1F2;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;color:#E11D48;margin-top:16px;">?</div>' +
+                '</div>';
+              },
+              options: opts,
+              answer: correctIdx,
+              explanation: 'İki şeffaf kart üst üste konulduğunda 1. ve 2. şekildeki boyalı karelerin tamamı birleşir.'
+            });
+          } else {
+            var orig = [];
+            var neg = [];
+            for (var m = 0; m < 9; m++) {
+              var val = ((m * 3 + idx) % 2 === 0) ? 1 : 0;
+              orig.push(val);
+              neg.push(val === 1 ? 0 : 1);
+            }
+            var nw2 = neg.slice();
+            nw2[4] = nw2[4] ? 0 : 1;
+            var nw3 = neg.slice();
+            nw3[0] = nw3[0] ? 0 : 1;
+
+            var nWrongs = [orig, nw2, nw3];
+            var nCorrectIdx = (idx + 2) % 4;
+            var nPtr = 0;
+            var nOpts = [];
+            for (var nk = 0; nk < 4; nk++) {
+              var nArr = (nk === nCorrectIdx) ? neg : nWrongs[nPtr++];
+              nOpts.push({ label: ['A', 'B', 'C', 'D'][nk], html: renderBWGrid3x3(nArr, 80, '#1E293B') });
+            }
+
+            list.push({
+              id: 'dyn_neg_' + idx,
+              category: 'Parça-Bütün',
+              difficulty: diff,
+              prompt: 'Verilen şeklin negatifi (siyahlar beyaz, beyazlar siyah) hangisidir?',
+              visual: function() { return renderBWGrid3x3(orig, 120, '#1E293B'); },
+              options: nOpts,
+              answer: nCorrectIdx,
+              explanation: 'Siyah boyalı olan tüm kareler beyaza, beyaz olan tüm kareler siyaha dönüştüğünde doğru görüntü oluşur.'
+            });
+          }
+        })(i);
+      }
+      return list;
+    }
+
+    // Dinamik Üretici 7: Benzeşim / Analoji (60 Soru)
+    function generateDynamicAnalogies(count) {
+      var pairs = [
+        { a1: '🌾 Buğday', a2: '🍞 Ekmek', b1: '🥛 Süt', b2: '🧀 Peynir', w: ['🥚 Yumurta', '🍯 Bal', '🧊 Buz'], exp: 'Buğdaydan ekmek yapılır; sütten ise peynir yapılır.' },
+        { a1: '🐝 Arı', a2: '🍯 Kovan', b1: '🐦 Kuş', b2: '🪺 Yuva', w: ['🐟 Balık', '☁️ Bulut', '🥚 Yumurta'], exp: 'Arı kovanda yaşar; kuş ise yuvada yaşar.' },
+        { a1: '🚂 Tren', a2: '🛤️ Ray', b1: '🚢 Gemi', b2: '🌊 Deniz', w: ['🛣️ Yol', '☁️ Bulut', '⚓ Çapa'], exp: 'Tren rayların üzerinde gider; gemi ise denizde gider.' },
+        { a1: '🐑 Kuzu', a2: '🐏 Koyun', b1: '🐄 Buzağı', b2: '🐮 İnek', w: ['🐐 Keçi', '🐎 At', '🥛 Süt'], exp: 'Kuzu koyunun yavrusudur; buzağı ise ineğin yavrusudur.' },
+        { a1: '🔥 Sıcak', a2: '❄️ Soğuk', b1: '⏰ Erken', b2: '🌙 Geç', w: ['🌅 Sabah', '⚡ Hızlı', '🐢 Yavaş'], exp: 'Sıcak ve soğuk zıt anlamlıdır. Erken kelimesinin zıttı Geç\'tir.' },
+        { a1: '🩺 Doktor', a2: '🏥 Hastane', b1: '👩‍🏫 Öğretmen', b2: '🏫 Okul', w: ['🎒 Öğrenci', '📚 Kitap', '✏️ Kalem'], exp: 'Doktor hastanede çalışır; öğretmen ise okulda çalışır.' },
+        { a1: '🕷️ Örümcek', a2: '8 Bacak', b1: '🐦 Kuş', b2: '2 Bacak', w: ['4 Bacak', '6 Bacak', '0 Bacak'], exp: 'Örümceğin 8 bacağı vardır; kuşun ise 2 bacağı vardır.' },
+        { a1: '☀️ Güneş', a2: '🌞 Gündüz', b1: '🌙 Ay', b2: '🌃 Gece', w: ['☁️ Bulut', '⭐ Yıldız', '🌈 Gökkuşağı'], exp: 'Güneş gündüz görünür; Ay ise gece görünür.' }
+      ];
+      var list = [];
+
+      for (var i = 0; i < count; i++) {
+        (function(idx) {
+          var p = pairs[idx % pairs.length];
+          var correctIdx = idx % 4;
+          var wPtr = 0;
+          var opts = [];
+          for (var k = 0; k < 4; k++) {
+            opts.push({
+              label: ['A', 'B', 'C', 'D'][k],
+              text: (k === correctIdx) ? p.b2 : p.w[wPtr++]
+            });
+          }
+          list.push({
+            id: 'dyn_ana_' + idx,
+            category: 'Benzeşim (Analoji)',
+            difficulty: (idx % 2 === 0) ? 'easy' : 'medium',
+            prompt: 'Üstteki iki kutu arasındaki ilişkiye göre "?" yerine hangisi gelmelidir?',
+            visual: function() {
+              return renderAnalogy2x2(
+                '<strong style="font-size:16px;">' + p.a1 + '</strong>',
+                '<strong style="font-size:16px;">' + p.a2 + '</strong>',
+                '<strong style="font-size:16px;">' + p.b1 + '</strong>'
+              );
+            },
+            options: opts,
+            answer: correctIdx,
+            explanation: p.exp
+          });
+        })(i);
+      }
+      return list;
+    }
+
+    // Dinamik Üretici 8: Kelime-Sayı Şifreleme (60 Soru)
+    function generateDynamicCiphers(count) {
+      var words = [
+        { w: 'K A L E', ask: 'K E L E K', idx: [0, 3, 2, 3, 0] },
+        { w: 'M A S A', ask: 'A S M A', idx: [1, 2, 0, 1] },
+        { w: 'K İ T A P', ask: 'P A T İ K', idx: [4, 3, 2, 1, 0] },
+        { w: 'B A L I K', ask: 'K I L A B', idx: [4, 3, 2, 1, 0] },
+        { w: 'O K U L', ask: 'K O L U', idx: [1, 0, 3, 2] },
+        { w: 'D E N İ Z', ask: 'İ Z D E N', idx: [3, 4, 0, 1, 2] },
+        { w: 'Y I L D I Z', ask: 'Y I L', idx: [0, 1, 2] },
+        { w: 'A R A B A', ask: 'B A R A', idx: [3, 0, 1, 2] }
+      ];
+      var list = [];
+
+      for (var i = 0; i < count; i++) {
+        (function(idx) {
+          var item = words[idx % words.length];
+          var letters = item.w.split(' ');
+          var baseDigit = 1 + (idx % 5);
+          var digits = [];
+          for (var d = 0; d < letters.length; d++) {
+            digits.push(((baseDigit + d * 2) % 9) + 1);
+          }
+          var ansCode = '';
+          for (var x = 0; x < item.idx.length; x++) {
+            ansCode += String(digits[item.idx[x]]);
+          }
+
+          var w1 = ansCode.split('').reverse().join('');
+          if (w1 === ansCode) w1 = '9876';
+          var w2 = digits.join('').slice(0, ansCode.length);
+          if (w2 === ansCode) w2 = '1234';
+          var lastDigit = ((parseInt(ansCode.slice(-1), 10) + 3) % 9) + 1;
+          var w3 = ansCode.slice(0, -1) + String(lastDigit);
+
+          var wrongs = [w1, w2, w3];
+          var correctIdx = idx % 4;
+          var wPtr = 0;
+          var opts = [];
+          for (var k = 0; k < 4; k++) {
+            opts.push({
+              label: ['A', 'B', 'C', 'D'][k],
+              text: (k === correctIdx) ? ansCode : wrongs[wPtr++]
+            });
+          }
+
+          list.push({
+            id: 'dyn_ciph_' + idx,
+            category: 'Şifreleme',
+            difficulty: (idx % 2 === 0) ? 'easy' : 'medium',
+            prompt: 'Şifreleme kuralına göre "' + item.ask.replace(/ /g, '') + '" kelimesinin şifresi hangisidir?',
+            visual: function() {
+              return '<div style="display:flex;flex-direction:column;gap:10px;align-items:center;">' +
+                '<div style="display:flex;align-items:center;gap:12px;background:#EFF6FF;border:2px solid #BFDBFE;padding:12px 20px;border-radius:16px;">' +
+                  '<span style="font-size:20px;font-weight:900;letter-spacing:3px;">' + item.w + '</span>' +
+                  '<span style="font-size:18px;font-weight:900;color:#2563EB;">→</span>' +
+                  '<span style="font-size:20px;font-weight:900;letter-spacing:3px;color:#1D4ED8;">' + digits.join(' ') + '</span>' +
+                '</div>' +
+                '<div style="display:flex;align-items:center;gap:12px;background:#FFFBEB;border:2px solid #FDE68A;padding:12px 20px;border-radius:16px;">' +
+                  '<span style="font-size:20px;font-weight:900;letter-spacing:3px;">' + item.ask + '</span>' +
+                  '<span style="font-size:18px;font-weight:900;color:#D97706;">→</span>' +
+                  '<span style="font-size:22px;font-weight:900;color:#E11D48;">?</span>' +
+                '</div>' +
+              '</div>';
+            },
+            options: opts,
+            answer: correctIdx,
+            explanation: 'Her harfin altındaki rakamı sırasıyla yerleştirdiğimizde ' + item.ask.replace(/ /g, '') + ' kelimesinin şifresi ' + ansCode + ' olur.'
+          });
+        })(i);
+      }
+      return list;
+    }
+
+    // Dinamik Üretici 9: Kısa Süreli Görsel Hafıza (45 Soru)
+    function generateDynamicMemory(count) {
+      var shapes = ['star', 'circle', 'square', 'triangle', 'heart', 'diamond', 'hexagon'];
+      var colors = ['red', 'blue', 'green', 'yellow', 'orange', 'purple'];
+      var list = [];
+
+      for (var i = 0; i < count; i++) {
+        (function(idx) {
+          var s1 = shapes[idx % shapes.length];
+          var s2 = shapes[(idx + 2) % shapes.length];
+          var s3 = shapes[(idx + 4) % shapes.length];
+          var c1 = colors[idx % colors.length];
+          var c2 = colors[(idx + 2) % colors.length];
+          var c3 = colors[(idx + 4) % colors.length];
+
+          var correctHTML = '<div style="display:flex;gap:4px;">' + drawShapeSVG(s1, c1, 26) + drawShapeSVG(s2, c2, 26) + drawShapeSVG(s3, c3, 26) + '</div>';
+          var w1 = '<div style="display:flex;gap:4px;">' + drawShapeSVG(s1, c1, 26) + drawShapeSVG(s3, c3, 26) + drawShapeSVG(s2, c2, 26) + '</div>';
+          var w2 = '<div style="display:flex;gap:4px;">' + drawShapeSVG(s2, c2, 26) + drawShapeSVG(s1, c1, 26) + drawShapeSVG(s3, c3, 26) + '</div>';
+          var w3 = '<div style="display:flex;gap:4px;">' + drawShapeSVG(s1, c3, 26) + drawShapeSVG(s2, c2, 26) + drawShapeSVG(s3, c1, 26) + '</div>';
+
+          var correctIdx = (idx + 1) % 4;
+          var wrongs = [w1, w2, w3];
+          var wPtr = 0;
+          var opts = [];
+          for (var k = 0; k < 4; k++) {
+            opts.push({
+              label: ['A', 'B', 'C', 'D'][k],
+              html: (k === correctIdx) ? correctHTML : wrongs[wPtr++]
+            });
+          }
+
+          list.push({
+            id: 'dyn_mem_' + idx,
+            category: 'Görsel Hafıza',
+            difficulty: (idx % 2 === 0) ? 'medium' : 'hard',
+            isMemory: true,
+            memorySeconds: 5,
+            prompt: 'Ekrandaki 3 şekli ve renklerini dikkatlice aklında tut!',
+            afterPrompt: 'Az önce ekranda gördüğün 3 şeklin doğru sıralaması hangisiydi?',
+            visual: function() {
+              return '<div style="display:flex;align-items:center;gap:14px;background:#EEF2FF;border:2px solid #C7D2FE;padding:20px;border-radius:22px;">' +
+                drawShapeSVG(s1, c1, 58) +
+                drawShapeSVG(s2, c2, 58) +
+                drawShapeSVG(s3, c3, 58) +
+              '</div>';
+            },
+            options: opts,
+            answer: correctIdx,
+            explanation: 'Soldan sağa doğru: ' + COLOR_NAMES_TR[c1] + ' ' + SHAPE_NAMES_TR[s1] + ', ' + COLOR_NAMES_TR[c2] + ' ' + SHAPE_NAMES_TR[s2] + ' ve ' + COLOR_NAMES_TR[c3] + ' ' + SHAPE_NAMES_TR[s3] + ' vardı.'
+          });
+        })(i);
+      }
+      return list;
+    }
+
+    // Toplam 820 Benzersiz Soru Havuzunu Oluştur
+    var QUESTION_BANK = BASE_QUESTIONS.concat(
+      generateDynamicMatrices(150),
+      generateDynamicMirrors(110),
+      generateDynamicRotations(100),
+      generateDynamicCubes(100),
+      generateDynamicNumbers(110),
+      generateDynamicPartWhole(100),
+      generateDynamicAnalogies(60),
+      generateDynamicCiphers(60),
+      generateDynamicMemory(45)
+    );
+
+    /* ==========================================================================
+       3. HATA KORUMALI BELLEK VE UYGULAMA YÖNETİMİ
+       ========================================================================== */
+    var STORAGE_KEY = 'bilsem_2sinif_offline_v3';
+    var userStats = {
+      name: 'Şampiyon',
+      totalSolved: 0,
+      streak: 0,
+      lastActiveDate: null,
+      dailyDate: new Date().toDateString(),
+      dailySolved: 0,
+      seenQuestionIds: []
+    };
+
+    var currentQuiz = {
+      mode: 'daily25',
+      questions: [],
+      currentIndex: 0,
+      userAnswers: [],
+      timerEnabled: true,
+      timeLeft: 40,
+      timerInterval: null,
+      memoryInterval: null,
+      memoryRevealed: {}
+    };
+
+    function loadStats() {
+      try {
+        if (window.localStorage) {
+          var saved = window.localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            var parsed = JSON.parse(saved);
+            if (parsed && typeof parsed === 'object') {
+              userStats.name = parsed.name || 'Şampiyon';
+              userStats.totalSolved = parsed.totalSolved || 0;
+              userStats.streak = parsed.streak || 0;
+              userStats.lastActiveDate = parsed.lastActiveDate || null;
+              userStats.dailyDate = parsed.dailyDate || new Date().toDateString();
+              userStats.dailySolved = parsed.dailySolved || 0;
+              userStats.seenQuestionIds = Array.isArray(parsed.seenQuestionIds) ? parsed.seenQuestionIds : [];
+            }
+          }
+        }
+        var today = new Date().toDateString();
+        if (userStats.dailyDate !== today) {
+          var yesterday = new Date(Date.now() - 86400000).toDateString();
+          if (userStats.lastActiveDate !== yesterday && userStats.lastActiveDate !== today) {
+            userStats.streak = 0;
+          }
+          userStats.dailyDate = today;
+          userStats.dailySolved = 0;
+          saveStats();
+        }
+      } catch (err) {
+        // Dosya sisteminde localStorage kapalıysa sessizce bellek içi (in-memory) çalışmaya devam et
+      }
+    }
+
+    function saveStats() {
+      try {
+        if (window.localStorage) {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(userStats));
+        }
+      } catch (err) {
+        // Bellek içi yedek koruma
+      }
+    }
+
+    function updateDashboardUI() {
+      document.getElementById('student-name-display').textContent = userStats.name;
+      document.getElementById('welcome-name').textContent = userStats.name;
+      document.getElementById('student-avatar').textContent = userStats.name.charAt(0).toUpperCase();
+      document.getElementById('header-streak').textContent = userStats.streak + ' Gün';
+      document.getElementById('header-total-solved').textContent = userStats.totalSolved + ' Soru';
+
+      var dailyCount = Math.min(userStats.dailySolved, 25);
+      var pct = Math.round((dailyCount / 25) * 100);
+      document.getElementById('daily-progress-text').textContent = userStats.dailySolved + ' / 25 Soru';
+      document.getElementById('daily-progress-bar').style.width = pct + '%';
+
+      var seenCount = userStats.seenQuestionIds.length;
+      var remaining = Math.max(0, QUESTION_BANK.length - seenCount);
+      document.getElementById('pool-count-badge').textContent = remaining + ' Yeni / ' + QUESTION_BANK.length + ' Toplam Soru';
+      document.getElementById('seen-count-badge').textContent = String(seenCount);
+    }
+
+    function renderCategoryPills() {
+      var counts = {};
+      for (var i = 0; i < QUESTION_BANK.length; i++) {
+        var cat = QUESTION_BANK[i].category;
+        counts[cat] = (counts[cat] || 0) + 1;
+      }
+      var icons = {
+        'Matris Tamamlama': '🧩',
+        'Birim Küp Sayma': '🧊',
+        'Ayna Simetrisi': '🪞',
+        'Şekil Döndürme': '🔄',
+        'Benzeşim (Analoji)': '🔗',
+        'Gölge Bulma': '👥',
+        'Şifreleme': '🔐',
+        'Parça-Bütün': '🧱',
+        'Örüntü & Dikkat': '🔢',
+        'Görsel Hafıza': '👁️'
+      };
+      var html = '';
+      for (var key in counts) {
+        if (counts.hasOwnProperty(key)) {
+          html += '<div class="cat-pill">' +
+            '<span style="font-size:20px;">' + (icons[key] || '📘') + '</span>' +
+            '<div>' +
+              '<div style="font-size:12px;font-weight:900;color:#0F172A;">' + key + '</div>' +
+              '<div style="font-size:11px;font-weight:700;color:#64748B;">' + counts[key] + ' Soru</div>' +
+            '</div>' +
+          '</div>';
+        }
+      }
+      document.getElementById('category-pills').innerHTML = html;
+    }
+
+    function shuffleArray(arr) {
+      var copy = arr.slice();
+      for (var i = copy.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var temp = copy[i];
+        copy[i] = copy[j];
+        copy[j] = temp;
+      }
+      return copy;
+    }
+
+    function pickFreshQuestions(pool, count, seenMap) {
+      var unseen = [];
+      var seen = [];
+      for (var i = 0; i < pool.length; i++) {
+        if (seenMap[pool[i].id]) {
+          seen.push(pool[i]);
+        } else {
+          unseen.push(pool[i]);
+        }
+      }
+      unseen = shuffleArray(unseen);
+      if (unseen.length >= count) {
+        return unseen.slice(0, count);
+      }
+      seen = shuffleArray(seen);
+      return unseen.concat(seen.slice(0, count - unseen.length));
+    }
+
+    function startQuiz(mode) {
+      currentQuiz.mode = mode;
+      var timerEl = document.getElementById('timer-toggle');
+      currentQuiz.timerEnabled = timerEl ? timerEl.checked : true;
+      currentQuiz.currentIndex = 0;
+      currentQuiz.memoryRevealed = {};
+
+      var seenMap = {};
+      for (var s = 0; s < userStats.seenQuestionIds.length; s++) {
+        seenMap[userStats.seenQuestionIds[s]] = true;
+      }
+
+      var selected = [];
+      if (mode === 'daily25') {
+        var easyPool = QUESTION_BANK.filter(function(q) { return q.difficulty === 'easy'; });
+        var medPool  = QUESTION_BANK.filter(function(q) { return q.difficulty === 'medium'; });
+        var hardPool = QUESTION_BANK.filter(function(q) { return q.difficulty === 'hard'; });
+        selected = shuffleArray(
+          pickFreshQuestions(easyPool, 9, seenMap)
+            .concat(pickFreshQuestions(medPool, 9, seenMap))
+            .concat(pickFreshQuestions(hardPool, 7, seenMap))
+        );
+      } else {
+        var filteredPool = QUESTION_BANK.filter(function(q) { return q.difficulty === mode; });
+        selected = pickFreshQuestions(filteredPool, 15, seenMap);
+      }
+
+      currentQuiz.questions = selected;
+      currentQuiz.userAnswers = [];
+      for (var a = 0; a < selected.length; a++) {
+        currentQuiz.userAnswers.push(null);
+      }
+
+      document.getElementById('main-header').classList.add('hidden');
+      document.getElementById('home-screen').classList.add('hidden');
+      document.getElementById('result-screen').classList.add('hidden');
+      document.getElementById('quiz-screen').classList.remove('hidden');
+
+      document.getElementById('timer-box').style.display = currentQuiz.timerEnabled ? 'block' : 'none';
+
+      renderQuestionDots();
+      renderCurrentQuestion();
+    }
+
+    function restartSameMode() {
+      startQuiz(currentQuiz.mode);
+    }
+
+    function renderQuestionDots() {
+      var html = '';
+      for (var i = 0; i < currentQuiz.questions.length; i++) {
+        var cls = 'dot-btn';
+        if (i === currentQuiz.currentIndex) {
+          cls += ' current';
+        } else if (currentQuiz.userAnswers[i] !== null) {
+          cls += ' answered';
+        }
+        html += '<button type="button" class="' + cls + '" onclick="jumpToQuestion(' + i + ')">' + (i + 1) + '</button>';
+      }
+      document.getElementById('question-dots').innerHTML = html;
+    }
+
+    function renderCurrentQuestion() {
+      clearInterval(currentQuiz.timerInterval);
+      clearInterval(currentQuiz.memoryInterval);
+
+      var idx = currentQuiz.currentIndex;
+      var q = currentQuiz.questions[idx];
+      var total = currentQuiz.questions.length;
+
+      document.getElementById('q-counter').textContent = 'Soru ' + (idx + 1) + ' / ' + total;
+      document.getElementById('q-category-badge').textContent = q.category;
+
+      var diffBadge = document.getElementById('q-difficulty-badge');
+      if (q.difficulty === 'easy') {
+        diffBadge.textContent = 'Kolay';
+        diffBadge.style.background = '#D1FAE5';
+        diffBadge.style.color = '#065F46';
+      } else if (q.difficulty === 'medium') {
+        diffBadge.textContent = 'Orta';
+        diffBadge.style.background = '#FEF3C7';
+        diffBadge.style.color = '#92400E';
+      } else {
+        diffBadge.textContent = 'Zor';
+        diffBadge.style.background = '#FFE4E6';
+        diffBadge.style.color = '#9F1239';
+      }
+
+      document.getElementById('prev-btn').disabled = (idx === 0);
+      document.getElementById('next-btn-text').textContent = (idx === total - 1) ? 'Sınavı Bitir ✓' : 'Sonraki →';
+
+      var promptEl = document.getElementById('question-prompt');
+      var visualEl = document.getElementById('question-visual');
+      var optionsEl = document.getElementById('options-grid');
+
+      // Hafıza sorusu özel akışı
+      if (q.isMemory && !currentQuiz.memoryRevealed[q.id]) {
+        promptEl.textContent = q.prompt;
+        visualEl.innerHTML = '<div style="display:flex;flex-direction:column;align-items:center;gap:12px;">' +
+          q.visual() +
+          '<div style="width:220px;height:10px;background:#E2E8F0;border-radius:99px;overflow:hidden;">' +
+            '<div id="mem-bar" style="height:100%;width:100%;background:#4F46E5;transition:width 0.1s linear;"></div>' +
+          '</div>' +
+          '<span style="font-size:13px;font-weight:900;color:#4F46E5;">👁️ Şekilleri hafızana kaydet (5 saniye)...</span>' +
+        '</div>';
+        optionsEl.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:24px;color:#64748B;font-weight:800;">Şekiller gizlendikten sonra şıklar açılacak...</div>';
+
+        var elapsed = 0;
+        var duration = (q.memorySeconds || 5) * 1000;
+        currentQuiz.memoryInterval = setInterval(function() {
+          elapsed += 100;
+          var bar = document.getElementById('mem-bar');
+          if (bar) {
+            bar.style.width = Math.max(0, 100 - (elapsed / duration) * 100) + '%';
+          }
+          if (elapsed >= duration) {
+            clearInterval(currentQuiz.memoryInterval);
+            currentQuiz.memoryRevealed[q.id] = true;
+            renderCurrentQuestion();
+          }
+        }, 100);
+        return;
+      }
+
+      promptEl.textContent = q.isMemory ? (q.afterPrompt || q.prompt) : q.prompt;
+      visualEl.innerHTML = q.isMemory
+        ? '<div style="width:96px;height:96px;border-radius:24px;background:#F1F5F9;border:2.5px dashed #94A3B8;display:flex;align-items:center;justify-content:center;font-size:42px;">🙈</div>'
+        : q.visual();
+
+      var selectedAns = currentQuiz.userAnswers[idx];
+      var optsHtml = '';
+      for (var o = 0; o < q.options.length; o++) {
+        var opt = q.options[o];
+        var isSel = (selectedAns === o);
+        var content = opt.html ? opt.html : '<span>' + opt.text + '</span>';
+        optsHtml += '<button type="button" class="opt-btn' + (isSel ? ' selected' : '') + '" onclick="selectOption(' + o + ')">' +
+          '<span class="opt-letter">' + opt.label + '</span>' +
+          '<div class="opt-content">' + content + '</div>' +
+        '</button>';
+      }
+      optionsEl.innerHTML = optsHtml;
+
+      renderQuestionDots();
+
+      if (currentQuiz.timerEnabled) {
+        startQuestionTimer();
+      }
+    }
+
+    function startQuestionTimer() {
+      currentQuiz.timeLeft = 40;
+      updateTimerDisplay();
+      currentQuiz.timerInterval = setInterval(function() {
+        currentQuiz.timeLeft--;
+        updateTimerDisplay();
+        if (currentQuiz.timeLeft <= 0) {
+          clearInterval(currentQuiz.timerInterval);
+          if (currentQuiz.currentIndex < currentQuiz.questions.length - 1) {
+            nextQuestion();
+          } else {
+            finishQuiz();
+          }
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      var disp = document.getElementById('timer-display');
+      var box = document.getElementById('timer-box');
+      var s = Math.max(0, currentQuiz.timeLeft);
+      disp.textContent = '00:' + (s < 10 ? '0' + s : s);
+      if (s <= 10) {
+        box.classList.add('danger');
+      } else {
+        box.classList.remove('danger');
+      }
+    }
+
+    function selectOption(optIdx) {
+      currentQuiz.userAnswers[currentQuiz.currentIndex] = optIdx;
+      var buttons = document.querySelectorAll('#options-grid .opt-btn');
+      for (var i = 0; i < buttons.length; i++) {
+        if (i === optIdx) {
+          buttons[i].classList.add('selected');
+        } else {
+          buttons[i].classList.remove('selected');
+        }
+      }
+      renderQuestionDots();
+    }
+
+    function prevQuestion() {
+      if (currentQuiz.currentIndex > 0) {
+        currentQuiz.currentIndex--;
+        renderCurrentQuestion();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentQuiz.currentIndex < currentQuiz.questions.length - 1) {
+        currentQuiz.currentIndex++;
+        renderCurrentQuestion();
+      } else {
+        openFinishModal();
+      }
+    }
+
+    function jumpToQuestion(idx) {
+      currentQuiz.currentIndex = idx;
+      renderCurrentQuestion();
+    }
+
+    /* ==========================================================================
+       4. SINAV BİTİŞİ VE KARNE ANALİZİ
+       ========================================================================== */
+    function finishQuiz() {
+      clearInterval(currentQuiz.timerInterval);
+      clearInterval(currentQuiz.memoryInterval);
+      closeModal();
+
+      var correct = 0;
+      var wrong = 0;
+      var empty = 0;
+      var catStats = {};
+
+      for (var i = 0; i < currentQuiz.questions.length; i++) {
+        var q = currentQuiz.questions[i];
+        if (!catStats[q.category]) {
+          catStats[q.category] = { total: 0, correct: 0 };
+        }
+        catStats[q.category].total++;
+
+        var ans = currentQuiz.userAnswers[i];
+        if (ans === null) {
+          empty++;
+        } else if (ans === q.answer) {
+          correct++;
+          catStats[q.category].correct++;
+        } else {
+          wrong++;
+        }
+      }
+
+      var total = currentQuiz.questions.length;
+      var scorePct = Math.round((correct / total) * 100);
+      var answeredCount = correct + wrong;
+      var today = new Date().toDateString();
+
+      userStats.totalSolved += answeredCount;
+      userStats.dailySolved += answeredCount;
+
+      var seenMap = {};
+      for (var s = 0; s < userStats.seenQuestionIds.length; s++) {
+        seenMap[userStats.seenQuestionIds[s]] = true;
+      }
+      for (var j = 0; j < currentQuiz.questions.length; j++) {
+        if (currentQuiz.userAnswers[j] !== null) {
+          seenMap[currentQuiz.questions[j].id] = true;
+        }
+      }
+      userStats.seenQuestionIds = Object.keys(seenMap);
+
+      if (answeredCount > 0 && userStats.lastActiveDate !== today) {
+        userStats.streak += 1;
+        userStats.lastActiveDate = today;
+      }
+      saveStats();
+      updateDashboardUI();
+
+      document.getElementById('quiz-screen').classList.add('hidden');
+      document.getElementById('main-header').classList.remove('hidden');
+      document.getElementById('result-screen').classList.remove('hidden');
+
+      document.getElementById('stat-correct').textContent = String(correct);
+      document.getElementById('stat-wrong').textContent = String(wrong);
+      document.getElementById('stat-empty').textContent = String(empty);
+      document.getElementById('stat-score').textContent = '%' + scorePct;
+
+      var trophyEl = document.getElementById('result-trophy');
+      var titleEl = document.getElementById('result-title');
+      if (scorePct >= 80) {
+        trophyEl.textContent = '🏆';
+        titleEl.textContent = 'Muhteşemsin ' + userStats.name + '!';
+      } else if (scorePct >= 50) {
+        trophyEl.textContent = '🌟';
+        titleEl.textContent = 'Çok İyi Gidiyorsun ' + userStats.name + '!';
+      } else {
+        trophyEl.textContent = '💪';
+        titleEl.textContent = 'Harika Bir Antrenman Oldu ' + userStats.name + '!';
+      }
+
+      var bdHtml = '';
+      for (var cat in catStats) {
+        if (catStats.hasOwnProperty(cat)) {
+          var st = catStats[cat];
+          var cPct = Math.round((st.correct / st.total) * 100);
+          var barCol = (cPct >= 75) ? '#10B981' : ((cPct >= 40) ? '#F59E0B' : '#EF4444');
+          bdHtml += '<div class="breakdown-item">' +
+            '<div style="display:flex;justify-content:space-between;font-size:13px;font-weight:900;margin-bottom:8px;">' +
+              '<span>' + cat + '</span>' +
+              '<span>' + st.correct + ' / ' + st.total + ' (%' + cPct + ')</span>' +
+            '</div>' +
+            '<div style="width:100%;height:10px;background:#E2E8F0;border-radius:99px;overflow:hidden;">' +
+              '<div style="height:100%;width:' + cPct + '%;background:' + barCol + ';border-radius:99px;"></div>' +
+            '</div>' +
+          '</div>';
+        }
+      }
+      document.getElementById('category-breakdown').innerHTML = bdHtml;
+
+      renderReviewList('all');
+      window.scrollTo(0, 0);
+    }
+
+    function filterReview(mode) {
+      var btnAll = document.getElementById('rev-filter-all');
+      var btnWrong = document.getElementById('rev-filter-wrong');
+      if (mode === 'all') {
+        btnAll.style.background = '#2563EB';
+        btnAll.style.color = '#FFFFFF';
+        btnWrong.style.background = '#F1F5F9';
+        btnWrong.style.color = '#475569';
+      } else {
+        btnWrong.style.background = '#E11D48';
+        btnWrong.style.color = '#FFFFFF';
+        btnAll.style.background = '#F1F5F9';
+        btnAll.style.color = '#475569';
+      }
+      renderReviewList(mode);
+    }
+
+    function renderReviewList(filterMode) {
+      var listEl = document.getElementById('review-list');
+      var html = '';
+      var shownCount = 0;
+
+      for (var i = 0; i < currentQuiz.questions.length; i++) {
+        var q = currentQuiz.questions[i];
+        var userAns = currentQuiz.userAnswers[i];
+        var isCorrect = (userAns === q.answer);
+        if (filterMode === 'wrong' && isCorrect) continue;
+        shownCount++;
+
+        var badge = isCorrect
+          ? '<span style="background:#D1FAE5;color:#065F46;font-size:12px;font-weight:900;padding:4px 10px;border-radius:8px;">✓ Doğru</span>'
+          : (userAns === null
+              ? '<span style="background:#E2E8F0;color:#334155;font-size:12px;font-weight:900;padding:4px 10px;border-radius:8px;">⚪ Boş Bırakıldı</span>'
+              : '<span style="background:#FFE4E6;color:#9F1239;font-size:12px;font-weight:900;padding:4px 10px;border-radius:8px;">✕ Yanlış (Seçimin: ' + q.options[userAns].label + ')</span>');
+
+        var correctOpt = q.options[q.answer];
+        var correctPreview = correctOpt.html ? correctOpt.html : '<strong>' + correctOpt.text + '</strong>';
+
+        html += '<div class="review-card ' + (isCorrect ? 'is-correct' : 'is-wrong') + '">' +
+          '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">' +
+            '<div><strong>Soru ' + (i + 1) + '</strong> • <span style="font-size:12px;color:#64748B;font-weight:800;">' + q.category + '</span></div>' +
+            badge +
+          '</div>' +
+          '<div style="font-size:15px;font-weight:800;color:#0F172A;">' + (q.isMemory ? (q.afterPrompt || q.prompt) : q.prompt) + '</div>' +
+          '<div class="review-detail-box">' +
+            '<div>' + q.visual() + '</div>' +
+            '<div style="flex:1;min-width:200px;">' +
+              '<div style="display:flex;align-items:center;gap:8px;">' +
+                '<span style="font-size:12px;font-weight:900;color:#047857;">DOĞRU CEVAP (' + correctOpt.label + '):</span>' +
+                '<div style="background:#ECFDF5;border:1.5px solid #A7F3D0;padding:6px 12px;border-radius:10px;">' + correctPreview + '</div>' +
+              '</div>' +
+              '<div class="exp-box">💡 <strong>Çözüm Mantığı:</strong> ' + q.explanation + '</div>' +
+            '</div>' +
+          '</div>' +
+        '</div>';
+      }
+
+      if (shownCount === 0) {
+        listEl.innerHTML = '<div style="text-align:center;padding:24px;color:#059669;font-weight:900;">🎉 Tebrikler! Gösterilecek yanlış veya boş soru yok.</div>';
+      } else {
+        listEl.innerHTML = html;
+      }
+    }
+
+    function goHome() {
+      clearInterval(currentQuiz.timerInterval);
+      clearInterval(currentQuiz.memoryInterval);
+      document.getElementById('quiz-screen').classList.add('hidden');
+      document.getElementById('result-screen').classList.add('hidden');
+      document.getElementById('main-header').classList.remove('hidden');
+      document.getElementById('home-screen').classList.remove('hidden');
+      updateDashboardUI();
+    }
+
+    /* ==========================================================================
+       5. ÖZEL MODAL KUTULARI
+       ========================================================================== */
+    function openModal(opts) {
+      document.getElementById('modal-title').textContent = opts.title;
+      document.getElementById('modal-body').textContent = opts.body;
+      var inputWrap = document.getElementById('modal-input-wrap');
+      var inputEl = document.getElementById('modal-input');
+      if (opts.showInput) {
+        inputWrap.classList.remove('hidden');
+        inputEl.value = opts.defaultValue || '';
+      } else {
+        inputWrap.classList.add('hidden');
+      }
+      var confirmBtn = document.getElementById('modal-confirm-btn');
+      confirmBtn.textContent = opts.confirmText || 'Tamam';
+      confirmBtn.onclick = function() {
+        if (opts.onConfirm) opts.onConfirm(inputEl.value);
+        closeModal();
+      };
+      document.getElementById('custom-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('custom-modal').classList.add('hidden');
+    }
+
+    function openNameModal() {
+      openModal({
+        title: 'Öğrenci Adını Düzenle',
+        body: 'Uygulamada çocuğunuza nasıl hitap edilsin?',
+        showInput: true,
+        defaultValue: userStats.name,
+        confirmText: 'Kaydet',
+        onConfirm: function(val) {
+          var clean = String(val || '').trim();
+          if (clean) {
+            userStats.name = clean;
+            saveStats();
+            updateDashboardUI();
+          }
+        }
+      });
+    }
+
+    function confirmExitQuiz() {
+      openModal({
+        title: 'Sınavdan Çıkmak İstiyor Musun?',
+        body: 'Şu anki oturum kaydedilmeden ana ekrana dönülecek.',
+        confirmText: 'Evet, Çık',
+        onConfirm: function() { goHome(); }
+      });
+    }
+
+    function openFinishModal() {
+      var emptyCount = 0;
+      for (var i = 0; i < currentQuiz.userAnswers.length; i++) {
+        if (currentQuiz.userAnswers[i] === null) emptyCount++;
+      }
+      var msg = (emptyCount > 0)
+        ? 'Henüz cevaplanmamış ' + emptyCount + ' sorun var. Yine de sınavı bitirip karneni görmek istiyor musun?'
+        : 'Tüm soruları yanıtladın! Sınavı bitirip gelişim karneni görmek ister misin?';
+      openModal({
+        title: 'Sınavı Bitir',
+        body: msg,
+        confirmText: 'Karnemi Göster 🏆',
+        onConfirm: function() { finishQuiz(); }
+      });
+    }
+
+    function confirmResetMemory() {
+      openModal({
+        title: 'Soru Hafızasını Sıfırla',
+        body: 'Daha önce çözülen soruların kaydı temizlenecek ve tüm 820 soru havuzu yeniden "yeni soru" olarak açılacak. Onaylıyor musunuz?',
+        confirmText: 'Evet, Sıfırla',
+        onConfirm: function() {
+          userStats.seenQuestionIds = [];
+          saveStats();
+          updateDashboardUI();
+        }
+      });
+    }
+
+    // Sayfa yüklendiğinde hemen başlat
+    loadStats();
+    updateDashboardUI();
+    renderCategoryPills();
+  </script>
+</body>
+</html>
